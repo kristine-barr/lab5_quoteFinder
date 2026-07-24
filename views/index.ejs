@@ -1,0 +1,77 @@
+<!-- HEADER SECTION -->
+<%- include("partials/header.ejs") %>
+
+    <!-- TITLE IMAGE -->
+    <img src="/img/logo.png" id="logo" alt="Quote Finder Logo">
+
+    <!-- Search by Keyword -->
+    <form action="/searchByKeyword">
+
+        <label for="keyword">Keyword:</label>
+        <input type="text" id="keyword" name="keyword">
+
+        <button>Search</button>
+
+    </form>
+
+    <!-- Search by Author -->
+    <form action="/searchByAuthor">
+
+        <label for="author">Author:</label>
+
+        <select id="authorId" name="authorId">
+            
+            <option value="" selected disabled>- Select an Author -</option>
+
+            <% authors.forEach(author=> { %>
+
+                <option value="<%= author.authorId %>">
+                    <%= author.firstName %>
+                        <%= author.lastName %>
+
+                </option>
+
+                <% }) %>
+
+        </select>
+
+        <button>Search </button>
+    </form>
+
+    <!-- Search by Category -->
+    <form action="/searchByCategory">
+
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+
+            <option value="" selected disabled>- Select a Category -</option>
+
+            <% categories.forEach((category)=> { %>
+
+                <option value="<%= category.category %>">
+                    <%= category.category %>
+                </option>
+
+                <% }) %>
+
+        </select>
+
+        <button> Search</button>
+
+    </form>
+
+    <!-- Search by Likes -->
+    <form action="/searchByLikes">
+
+        <label for="minLikes">Minimum Likes:</label>
+        <input type="number" id="minLikes" name="minLikes">
+
+        <label for="maxLikes">Maximum Likes:</label>
+        <input type="number" id="maxLikes" name="maxLikes">
+
+        <button> Search</button>
+
+    </form>
+
+    <!-- FOOTER SECTION -->
+    <%- include("partials/footer.ejs") %>

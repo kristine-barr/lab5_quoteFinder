@@ -1,0 +1,216 @@
+/*==================================
+Overall Page 
+==================================*/
+body{
+
+    /* Set the page background color */
+    background-color: #E2Dcd0;
+
+    /* Set the default text color */
+    color: #433130;
+
+    /* Center all text and form elements */
+    text-align: center;
+}
+
+/*==================================
+Style the logo image  
+==================================*/
+#logo{
+
+    /* Set the logo width */
+    width: 600px;
+
+    /* Add space above the logo */
+    margin-top: 30px;
+
+    /* Add space below the logo */
+    margin-bottom: 30px;
+}
+
+/*==================================
+Form Style  
+==================================*/
+form {
+    /* Add space below each form */
+    margin-bottom: 15px;
+
+    /* Place the label, field, and button in one row */
+    display: flex; 
+
+    /* Center the form horizontally */
+    justify-content: center;
+
+    /* Align all form elements vertically */
+    align-items: center;
+
+    /* Add equal spacing between form elements */
+    gap: 8px;
+}
+
+/*==================================
+Align form labels  
+==================================*/
+label {
+    /* Display each label as a block with a fixed width */
+    display: inline-block;
+
+    /* Set the same width for all labels */
+    width: 120px;
+
+    /* Align the label text to the right */
+    text-align: right;
+}
+
+/*==================================
+Style inputs and dropdown menus 
+==================================*/
+input, 
+select {
+    /* Add space inside the fields */
+    padding: 7px 10px; 
+
+    /* Add a sage green border */
+    border: 2px solid #94a583;
+
+    /* Round the corners */
+    border-radius: 8px;
+
+    /* Match the page background */
+    background-color: #e2dcd0;
+
+    /* Match the default text color */
+    color:#433130;
+
+    /* Give all inputs and dropdown the same width */
+    width: 205px;
+}
+
+
+/*==================================
+Style all buttons  
+==================================*/
+button {
+    /* Set the button background */
+    background-color: #71713b;
+
+    /* Set the button text color */
+    color: #e2dcd0;
+
+    /* Remove the default border */
+    border: none; 
+
+    /* Add space inside the button */
+    padding: 8px 15px; 
+
+    /* Round the corners of the button */
+    border-radius: 8px;
+
+    /* Change the cursor to a pointer when hovering */
+    cursor: pointer; 
+
+    /* Smooth the hover animation */
+    transition: 0.3s;
+}
+
+/*==================================
+Button hover effect  
+==================================*/
+button:hover {
+    /* Change the button to sage green */
+    background-color: #94a583;
+
+    /* Change the text color for better contrast */
+    color: #433130;
+}
+
+/*==================================
+Result Page   
+==================================*/
+#resultTitle {
+    /* Set the font for the result title */
+    font-family: 'Momo Signature';
+
+    /* Set the text color */
+    color: #71713b; 
+
+    /* Set the font size */
+    font-size: 60px;
+
+    /* Add space above the title */
+    padding-top: 40px;
+
+    /* Add space below the title */
+    padding-bottom: 20px;
+}
+
+/*==================================
+Style each quote  
+==================================*/
+blockquote {
+    /* Give each quote a white background */
+    background-color: #E2Dcd0;
+
+    /* Add a sage green border */
+    border: 2px solid #94a583;
+
+    /* Round the corners */
+    border-radius: 12px;
+
+    /* Add space inside the quote */
+    padding: 20px; 
+
+    /* Center each quote card */
+    margin: 20px auto; 
+
+    /* Set the width of the card */
+    width: 75%;
+}
+
+/*==================================
+Style author links  
+==================================*/
+blockquote a {
+    /* Set the link color */
+    color: #71713b;
+
+    /* Remove the underline */
+    text-decoration: none;
+
+    /* Make the author's name bold */
+    font-weight: bold;
+}
+
+/*==================================
+Author link hover effect  
+==================================*/
+blockquote a:hover {
+    /* Change the color when hovering */
+    color: #94a583;
+
+    /* Underline the link */
+    text-decoration: underline;
+}
+
+/*==================================
+Style the "Back to Search" link 
+==================================*/
+#backLink {
+    /* Set the link color */
+    color: #71713b;
+
+    /* Remove the underline */
+    text-decoration: none;
+}
+
+/*==================================
+Back to Search hover effect  
+==================================*/
+#backLink:hover {
+
+    /* Change the color when hovering */
+    color: #94a583;
+
+    /* Underline the link */
+    text-decoration: underline;
+}
